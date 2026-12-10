@@ -44,35 +44,9 @@ concevoir une **application e-commerce complète**, depuis la base de données j
 - **Web Services REST**
 - **Base de données (MySQL)**
 
----
-
-## 📌 Principe général du projet
-
-Chaque équipe doit développer un **site Web e-commerce fonctionnel**, permettant la vente d’un type d’item **librement choisi**  
-(exemples : livres, produits électroniques, vêtements, équipements sportifs, etc.).
 
 ---
----
 
-## 🧑‍🤝‍🧑 Travail en équipe & Git
-
-- Le projet se réalise **en équipe**
-- Chaque équipe doit créer un **compte GitHub** portant le nom :
-pravan_2025_team_X
-
-
-👉 Le numéro `X` de chaque équipe est fourni dans:
-https://docs.google.com/spreadsheets/d/1V4Tjh3S1lrXuGrPJDkl9YSHlWG5u-_uKOngrlVyUb00/edit?gid=0#gid=0
-
-### Dépôt Git
-- Chaque équipe doit :
-  - Cloner le dépôt du mini-projet
-  - Travailler avec **le compte de l’équipe**
-  - Pusher régulièrement le code (comment ce qu'on faisait en TP)
-  
----
-
-## 🧩 Fonctionnalités obligatoires
 
 ### 🏪 Boutique
 - Une **page principale** présentant les items disponibles à la vente
@@ -129,25 +103,17 @@ https://docs.google.com/spreadsheets/d/1V4Tjh3S1lrXuGrPJDkl9YSHlWG5u-_uKOngrlVyU
   - modifier les items existants
   - supprimer des items
 
-⚠️ L’accès aux fonctionnalités d’administration doit être **strictement protégé**.
 
 ---
 
 ## 🗄️ Base de données
 
-La base de données doit contenir au minimum :
 - une table `users`
 - une table `items`
 - une table `cart` (ou équivalent)
 - une gestion des rôles (`user`, `admin`)
 
-Le schéma doit être **documenté** et **justifié**.
 
-
-## ⏰ Date limite de remise
-
-📅 **10 janvier 2026**  
-🕛 **à minuit (23h59)**
 
 ---
 
