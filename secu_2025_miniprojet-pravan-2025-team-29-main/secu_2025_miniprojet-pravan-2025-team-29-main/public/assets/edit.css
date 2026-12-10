@@ -1,0 +1,92 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+h2 {
+    text-align: center;
+    margin: 30px 0 20px;
+    color: #222;
+}
+
+
+.form-box {
+    max-width: 600px;
+    margin: 0 auto 50px;
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-box label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.form-box input[type="text"],
+.form-box input[type="number"],
+.form-box select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+.form-box input:focus,
+.form-box select:focus {
+    border-color: #4A90E2;
+    box-shadow: 0 0 5px rgba(74, 144, 226, 0.4);
+    outline: none;
+}
+
+.form-box button.btn {
+    padding: 12px;
+    background-color: #4A90E2;
+    color: #fff;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.form-box button.btn:hover {
+    background-color: #357ABD;
+    transform: translateY(-2px);
+}
+
+.form-box .btn-cancel {
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    background-color: #ccc;
+    color: #333;
+    font-weight: 600;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+
+.form-box .btn-cancel:hover {
+    background-color: #999;
+}
+
+
+@media (max-width: 650px) {
+    .form-box {
+        padding: 20px;
+    }
+}
