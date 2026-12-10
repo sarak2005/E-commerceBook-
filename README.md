@@ -112,5 +112,5 @@ concevoir une **application e-commerce complète**, depuis la base de données j
 - une table `cart` (ou équivalent)
 - une gestion des rôles (`user`, `admin`)
 
-
+---
 
