@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36172738/README.md)
 # 🛒 Mini-Projet – Conception d’une plateforme e-commerce Web
 
 ## 🌐 Préambule — Pourquoi ce projet ?
@@ -17,7 +16,7 @@ concevoir une **application e-commerce complète**, depuis la base de données j
 
 
 ---
-![E-commerce](assets/Banière.PNG)
+
 
 ## 🧠 Intitulé du mini-projet
 
@@ -114,8 +113,4 @@ concevoir une **application e-commerce complète**, depuis la base de données j
 - une gestion des rôles (`user`, `admin`)
 
 
-
----
-
-## 🚀 Ce que vous allez vraiment apprendre
 
