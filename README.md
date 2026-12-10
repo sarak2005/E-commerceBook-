@@ -1,215 +1,155 @@
-[README.txt](https://github.com/user-attachments/files/36172607/README.txt)
-📚 Web Dev Book Store
+[README.md](https://github.com/user-attachments/files/36172738/README.md)
+# 🛒 Mini-Projet – Conception d’une plateforme e-commerce Web
 
-Plateforme web de vente de livres en ligne avec :
+## 🌐 Préambule — Pourquoi ce projet ?
 
-Authentification (client / admin)
+Les plateformes e-commerce sont parmi les **applications Web les plus complexes et les plus utilisées** au monde.  
+Elles combinent à la fois :
+- gestion des utilisateurs,
+- sécurité,
+- persistance des données,
+- logique métier,
+- performance,
+- et expérience utilisateur.
 
-Catalogue de livres
+Ce mini-projet vous place dans une **situation proche d’un contexte professionnel réel** :  
+concevoir une **application e-commerce complète**, depuis la base de données jusqu’à l’interface utilisateur, en respectant les **principes d’architecture Web modernes**.
 
-Panier
 
-Commandes
+---
+![E-commerce](assets/Banière.PNG)
 
-Dashboard administrateur pour gérer les livres
+## 🧠 Intitulé du mini-projet
 
+### **Concevoir et développer une plateforme e-commerce Web**
 
+---
 
-🏗️ Architecture du projet
-web-dev-book/
-│
-├── public/                 # Frontend + points d’entrée du site
-│   │
-│   ├── index.php           # Catalogue des livres
-│   ├── login.php           # Connexion
-│   ├── register.php        # Inscription
-│   ├── logout.php          # Déconnexion
-│   ├── cart.php            # Panier
-│   ├── checkout.php        # Validation de la commande
-│   ├── orders.php          # Historique des commandes
-│   ├── cards.php           # Détails d’un livre
-│   │
-│   ├── admin/              # Interface administrateur
-│   │   ├── admin.php       # Dashboard
-│   │   ├── add.php         # Ajouter un livre
-│   │   ├── edit.php        # Modifier un livre
-│   │   └── delete.php      # Supprimer un livre
-│   │
-│   ├── assets/             # CSS et styles
-│   ├── img/                # Images des livres
-│   └── uploads/            # Images uploadées par l’admin
-│
-├── src/
-│   ├── auth.php            # Gestion des sessions et rôles
-│   └── db.php              # Connexion PDO à MySQL
-│
-└── README.md
+## 🎯 Objectifs pédagogiques
 
-🧠 Principe de fonctionnement
-🔐 Authentification
+À l’issue de ce mini-projet, vous serez capables de :
 
-Les utilisateurs s’inscrivent via register.php
+- Concevoir une **architecture Web complète** (frontend / backend)
+- Implémenter une **logique métier e-commerce**
+- Gérer l’**authentification** et les **rôles utilisateurs**
+- Manipuler **cookies et sessions**
+- Interagir avec une **base de données**
 
-Connexion via login.php
+### Technologies attendues
+- **HTML / CSS**
+- **JavaScript**
+- **HTTP**
+- **PHP**
+- **AJAX**
+- **Web Services REST**
+- **Base de données (MySQL)**
 
-Les rôles sont stockés dans la table users
+---
 
-auth.php protège les pages :
+## 📌 Principe général du projet
 
-requireLogin() → utilisateur connecté
+Chaque équipe doit développer un **site Web e-commerce fonctionnel**, permettant la vente d’un type d’item **librement choisi**  
+(exemples : livres, produits électroniques, vêtements, équipements sportifs, etc.).
 
-requireAdmin() → admin uniquement
+---
+---
 
-📚 Catalogue
+## 🧑‍🤝‍🧑 Travail en équipe & Git
 
-index.php affiche les livres
+- Le projet se réalise **en équipe**
+- Chaque équipe doit créer un **compte GitHub** portant le nom :
+pravan_2025_team_X
 
-Filtre par catégorie et recherche
 
-Clic sur un livre → cards.php
+👉 Le numéro `X` de chaque équipe est fourni dans:
+https://docs.google.com/spreadsheets/d/1V4Tjh3S1lrXuGrPJDkl9YSHlWG5u-_uKOngrlVyUb00/edit?gid=0#gid=0
 
-🛒 Panier
+### Dépôt Git
+- Chaque équipe doit :
+  - Cloner le dépôt du mini-projet
+  - Travailler avec **le compte de l’équipe**
+  - Pusher régulièrement le code (comment ce qu'on faisait en TP)
+  
+---
 
-cart.php gère :
+## 🧩 Fonctionnalités obligatoires
 
-Ajouter un livre
+### 🏪 Boutique
+- Une **page principale** présentant les items disponibles à la vente
+- Chaque item doit contenir :
+  - un **nom**
+  - une **description**
+  - un **prix**
+- Les items doivent être **chargés depuis une base de données**
 
-Modifier quantité
+---
 
-Supprimer
+### 🔍 Recherche & filtrage
+- Mise en place d’un **moteur de recherche**
+- Filtrage selon **plusieurs critères** :
+  - prix
+  - catégorie
+  - mot-clé
+  - autres critères pertinents
 
-Vider le panier
+---
 
-Chaque utilisateur a une commande Pending
+### 📄 Page détail d’un item
+- Consultation d’une **page dédiée** à chaque item
+- Affichage détaillé :
+  - description complète
+  - prix
+  - option d’ajout au panier
 
-Les lignes sont stockées dans order_details
+---
 
-📦 Commandes
+### 👤 Authentification utilisateur
+- Possibilité pour un utilisateur de :
+  - se **connecter**
+  - se **déconnecter**
+- Gestion des **sessions**
+- Utilisation des **cookies**
 
-checkout.php :
+---
 
-Change le statut Pending → Shipped
+### 🛍️ Panier
+- Ajouter un item au panier
+- Supprimer un item du panier
+- Consulter l’état du panier :
+  - items sélectionnés
+  - quantités
+  - total
 
-orders.php :
+---
 
-Affiche l’historique de l’utilisateur
+### 🔐 Administration
+- Connexion d’un **administrateur**
+- Interface permettant à l’administrateur de :
+  - ajouter de nouveaux items
+  - modifier les items existants
+  - supprimer des items
 
-🛠️ Administration
+⚠️ L’accès aux fonctionnalités d’administration doit être **strictement protégé**.
 
-Accessible uniquement si role = admin
+---
 
-Fonctionnalités :
+## 🗄️ Base de données
 
-Ajouter un livre (add.php)
+La base de données doit contenir au minimum :
+- une table `users`
+- une table `items`
+- une table `cart` (ou équivalent)
+- une gestion des rôles (`user`, `admin`)
 
-Modifier (edit.php)
+Le schéma doit être **documenté** et **justifié**.
 
-Supprimer (delete.php)
 
-Voir tous les livres (admin.php)
+## ⏰ Date limite de remise
 
-Upload des images :
+📅 **10 janvier 2026**  
+🕛 **à minuit (23h59)**
 
-public/uploads/
+---
 
-🗄️ Base de données
+## 🚀 Ce que vous allez vraiment apprendre
 
-La base s’appelle :
-
-book_store
-
-
-Tables principales :
-
-Table	Rôle
-users	Comptes (client / admin)
-person	Informations personnelles
-books	Livres
-category	Catégories
-author	Auteurs
-orders	Commandes
-order_details	Détails des commandes
-
-Relations :
-
-Un user → plusieurs orders
-
-Une order → plusieurs order_details
-
-Un book → plusieurs order_details
-
-⚙️ Installation
-1️⃣ Prérequis
-
-XAMPP / WAMP / Laragon
-
-PHP 8+
-
-MySQL
-
-phpMyAdmin
-
-2️⃣ Importer la base de données
-
-Ouvrir phpMyAdmin
-
-Créer la base :
-
-book_store
-
-
-Importer le fichier SQL fourni
-
-3️⃣ Configurer la connexion
-
-Dans src/db.php :
-
-$host = "localhost";
-$dbname = "book_store";
-$user = "root";
-$password = "";
-
-
-Adapter selon ton PC.
-
-4️⃣ Lancer le projet
-
-Placer le dossier dans :
-
-wamp64\www/web-dev-book
-
-
-Puis ouvrir dans le navigateur :
-
-http://localhost/web-dev-book/public/register.php
-
-👤 Comptes
-
-Créer un compte via register.php
-Pour un admin, modifier dans la DB :
-
-UPDATE users SET role='admin' WHERE email='admin@mail.com';
-
-🧪 Fonctionnalités couvertes
-
-Inscription / Connexion
-
-Gestion des rôles
-
-Catalogue dynamique
-
-Upload images
-
-Panier
-
-Commandes
-
-Admin CRUD
-
-🔐 Sécurité
-
-Mots de passe hashés (password_hash)
-
-Requêtes PDO préparées
-
-Accès admin protégé par session
